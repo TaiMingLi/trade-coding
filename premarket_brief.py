@@ -25,7 +25,8 @@ USAGE:
     python premarket_brief.py --block bursa --tickers 7160.KL 0270.KL 5347.KL
 
     # with a Claude-written narrative (needs an API key):
-    export ANTHROPIC_API_KEY=sk-ant-...        # Windows: set ANTHROPIC_API_KEY=...
+    export ANTHROPIC_API_KEY=sk-ant-...        # Windows cmd: set ANTHROPIC_API_KEY=...
+    #                                          # Windows PowerShell: $env:ANTHROPIC_API_KEY="..."
     python premarket_brief.py --block us --tickers NVDA TSLA --ai --news news.txt
 
     # everything from a watchlist file (one ticker per line):
