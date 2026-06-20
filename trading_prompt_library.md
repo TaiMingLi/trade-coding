@@ -84,7 +84,7 @@ Requirements:
 SMB's video shows Claude *reading their email inbox on a schedule*. That specific trick needs an assistant with an email connector plus scheduled tasks (e.g. Claude Cowork / desktop with a Gmail connector and a scheduled task), not the plain chat window. Two realistic paths for you:
 
 1. **Manual-but-fast (today):** paste your broker morning note + a gapper screenshot into A2 every session. ~2 minutes.
-2. **Actually automated:** use the Python tool (`premarket_brief.py`) below. It pulls the price/volume/gap data itself, optionally asks Claude for the narrative, and writes the markdown + HTML dashboard. Schedule it with `cron` (Mac/Linux) or Task Scheduler (Windows) to run twice: ~8:00 AM MYT (Bursa) and ~8:30 PM MYT (US pre-market).
+2. **Actually automated:** use the Python tool (`premarket_brief.py`) in this folder. It pulls the price/volume/gap data itself, optionally asks Claude for the narrative, and writes the markdown + HTML dashboard. Schedule it with `cron` (Mac/Linux) or Task Scheduler (Windows) to run twice: ~8:00 AM MYT (Bursa) and ~8:30 PM MYT (US pre-market).
 
 ---
 
